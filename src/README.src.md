@@ -2,7 +2,7 @@
 
 **[Portfolio](https://www.takramerdesigns.com)**&nbsp;/ **[Resume](https://www.takramerdesigns.com/Thomas-Kramer-Brand-Product-Designer-Resume.pdf)**&nbsp;/ **[LinkedIn](https://www.linkedin.com/in/thomasakramer/)**&nbsp;/&nbsp;**[Email](mailto:takramerdesigns@gmail.com)**
 
-I design brands and products, then build them myself in Astro, React, WebGPU and Cloudflare&nbsp;Workers, mostly with Claude&nbsp;Code. I work at 400%&nbsp;zoom, so I lean on grids, tokens and keyboard flow, and I notice a 2&nbsp;px offset. Function, intention,&nbsp;precision.
+I design brands and products, then build them myself in Astro, React, WebGPU and Cloudflare&nbsp;Workers, mostly with Claude&nbsp;Code. I work at 400%&nbsp;zoom, so I lean on grids, tokens and keyboard flow, and I notice a 2&nbsp;px offset. Led by three core principles of function, intention,&nbsp;and precision.
 
 ### Shipped
 
@@ -17,15 +17,24 @@ I design brands and products, then build them myself in Astro, React, WebGPU and
 
 ### Open source
 
+#### Skills & Plugins
 - **[deep-redesign](https://github.com/Takramer/deep-redesign).** A Claude skill that runs a research‑led website redesign: intake, sourced research, A/B rounds, Playwright checks and live‑site&nbsp;audits.
-- **[glass-controls](https://github.com/Takramer/glass-controls).** Liquid glass buttons, tabs, a slider and frosted menus on one WebGL2 engine, with spring touch&nbsp;physics.
-- **[physarum](https://github.com/Takramer/physarum).** 150,000&nbsp;slime‑mold agents in a WebGPU shader grow toward the words on the page while a generative score&nbsp;plays.
-- **[revenant](https://github.com/Takramer/revenant).** A web page with something living in it: a small language model runs in your browser, watches you and rewrites the&nbsp;page.
 - **[isomorph](https://github.com/Takramer/isomorph).** A Claude&nbsp;Code plugin that checks whether two versions of the same logic behave alike, and hands you the smallest input where they&nbsp;don't.
+
+#### Libraries
+- **[glass-controls](https://github.com/Takramer/glass-controls).** Liquid glass buttons, tabs, a slider and frosted menus on one WebGL2 engine, with spring touch&nbsp;physics.
+- **[leafturn](https://github.com/Takramer/leafturn).** A page turn that bends like paper and still behaves like a web page: WebGL2, 10&nbsp;KB gzipped, no&nbsp;dependencies.
 - **[AgentTradingLogic](https://github.com/Takramer/AgentTradingLogic).** Tests stock strategies honestly: real costs, no hindsight, every test written down first. Four&nbsp;of&nbsp;five ideas thrown&nbsp;out.
+
+#### Products
+- **[underline-showcase](https://github.com/Takramer/underline-showcase).** A read‑only public copy of Underline: AI earnings briefs built from SEC filings, every number checked before you see&nbsp;it.
 - **[analytics-desk](https://github.com/Takramer/analytics-desk).** Cloudflare, Search&nbsp;Console, Bing and Umami numbers on one page, with an AI read of what to&nbsp;change.
 - **[courtside](https://github.com/Takramer/courtside).** A fantasy basketball dashboard: start/sit calls, matchup projections and waiver pickups from free public&nbsp;feeds.
 - **[takramerdesigns.com](https://github.com/Takramer/takramerdesigns.com).** The code behind my portfolio, Astro on Cloudflare&nbsp;Pages.
+
+#### Tests
+- **[physarum](https://github.com/Takramer/physarum).** 150,000&nbsp;slime‑mold agents in a WebGPU shader grow toward the words on the page while a generative score&nbsp;plays.
+- **[revenant](https://github.com/Takramer/revenant).** A web page with something living in it: a small language model runs in your browser, watches you and rewrites the&nbsp;page.
 
 Charlotte, NC. BFA Graphic&nbsp;Design, UNC&nbsp;Charlotte. Open to full‑time roles in brand design, product design and design&nbsp;engineering.
 
