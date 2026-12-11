@@ -16,7 +16,7 @@ import uharfbuzz as hb
 
 SRC = Path(__file__).parent
 OUT = SRC.parent / 'assets'
-THUMBS = SRC.parent.parent / 'takd/site/src/assets/thumbs'
+ASSETS = SRC.parent.parent / 'takd/site/src/assets'
 # Fonts come from the site checkout, not this repo: Endless is licensed for the site, so this public
 # repo carries only the glyph subsets baked into each SVG.
 FONT_DIR = SRC.parent.parent / 'takd/site/public/fonts'
@@ -197,11 +197,11 @@ def hero(theme, layout):
 
 
 # --- Screenshot frames ------------------------------------------------------------------------------
-def jpeg(slug, w=1600):
+def jpeg(src, w=1600):
     with tempfile.TemporaryDirectory() as d:
         out = Path(d) / 'x.jpg'
         subprocess.run(['sips', '-s', 'format', 'jpeg', '-s', 'formatOptions', '74', '--resampleWidth', str(w),
-                        str(THUMBS / f'{slug}.jpg'), '--out', str(out)], check=True, capture_output=True)
+                        str(src), '--out', str(out)], check=True, capture_output=True)
         return base64.b64encode(out.read_bytes()).decode()
 
 
@@ -220,8 +220,11 @@ def shot(theme, slug, title, data):
     svg.save(f'shot-{slug}-{theme}.svg')
 
 
-SHOTS = [('grace-one-church', 'Grace One Church website'), ('underline', 'Underline, briefs on SEC filings'),
-         ('nydex', 'Nydex trading workstation')]
+# Grace One: the hero still (the case study cover). Nydex: the backtest screen cut from the laptop
+# mockup, sidebar and browser bar trimmed so the app fills 3:2.
+SHOTS = [('grace-one-church', 'Grace One Church website', ASSETS / 'covers/grace-one-church.jpg'),
+         ('underline', 'Underline, briefs on SEC filings', ASSETS / 'thumbs/underline.jpg'),
+         ('nydex', 'Nydex trading workstation', SRC / 'nydex-backtest.jpg')]
 
 DARK = '(prefers-color-scheme: dark)'
 PHONE = '(max-width: 479px)'
@@ -252,8 +255,8 @@ if __name__ == '__main__':
     n = {}
     for theme in THEMES:
         n = {lay: hero(theme, lay) for lay in LAYOUTS}
-    for slug, title in SHOTS:
-        data = jpeg(slug)
+    for slug, title, src in SHOTS:
+        data = jpeg(src)
         for theme in THEMES:
             shot(theme, slug, title, data)
     readme = re.sub(r'\[\[(.+?)\]\]', picture, (SRC / 'README.src.md').read_text())
