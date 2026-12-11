@@ -19,6 +19,7 @@ I design brands and products, then build them myself in Astro, React, WebGPU and
 
 #### Skills & Plugins
 - **[deep-redesign](https://github.com/Takramer/deep-redesign).** A Claude skill that runs a research‑led website redesign: intake, sourced research, A/B rounds, Playwright checks and live‑site&nbsp;audits.
+- **[studio](https://github.com/Takramer/studio).** A Claude&nbsp;Code plugin: a team of agents for research, direction, brand, UX, frontend, backend and security that takes a new project from idea to checked&nbsp;preview.
 - **[isomorph](https://github.com/Takramer/isomorph).** A Claude&nbsp;Code plugin that checks whether two versions of the same logic behave alike, and hands you the smallest input where they&nbsp;don't.
 
 #### Libraries
