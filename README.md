@@ -17,20 +17,20 @@ I design brands and products, then build them myself in Astro, React, WebGPU and
 
 ### Open source
 
-## Skills & Plugins
+#### Skills & Plugins
 - **[deep-redesign](https://github.com/Takramer/deep-redesign).** A Claude skill that runs a research‑led website redesign: intake, sourced research, A/B rounds, Playwright checks and live‑site&nbsp;audits.
 - **[isomorph](https://github.com/Takramer/isomorph).** A Claude&nbsp;Code plugin that checks whether two versions of the same logic behave alike, and hands you the smallest input where they&nbsp;don't.
 
-## Libraries
+#### Libraries
 - **[glass-controls](https://github.com/Takramer/glass-controls).** Liquid glass buttons, tabs, a slider and frosted menus on one WebGL2 engine, with spring touch&nbsp;physics.
 - **[AgentTradingLogic](https://github.com/Takramer/AgentTradingLogic).** Tests stock strategies honestly: real costs, no hindsight, every test written down first. Four&nbsp;of&nbsp;five ideas thrown&nbsp;out.
 
-## Products
+#### Products
 - **[analytics-desk](https://github.com/Takramer/analytics-desk).** Cloudflare, Search&nbsp;Console, Bing and Umami numbers on one page, with an AI read of what to&nbsp;change.
 - **[courtside](https://github.com/Takramer/courtside).** A fantasy basketball dashboard: start/sit calls, matchup projections and waiver pickups from free public&nbsp;feeds.
 - **[takramerdesigns.com](https://github.com/Takramer/takramerdesigns.com).** The code behind my portfolio, Astro on Cloudflare&nbsp;Pages.
 
-## Random
+#### Tests
 - **[physarum](https://github.com/Takramer/physarum).** 150,000&nbsp;slime‑mold agents in a WebGPU shader grow toward the words on the page while a generative score&nbsp;plays.
 - **[revenant](https://github.com/Takramer/revenant).** A web page with something living in it: a small language model runs in your browser, watches you and rewrites the&nbsp;page.
 
